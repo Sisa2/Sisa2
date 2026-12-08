@@ -84,6 +84,3 @@ Helped build a responsive company website, working on the front end and parts of
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sisanda-manqina-874715242/)
 
----
-
-*Building, experimenting, learning and growing one project at a time. 🚀*
