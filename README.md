@@ -82,7 +82,6 @@ Helped build a responsive company website, working on the front end and parts of
 
 ### 📫 Connect With Me
 
-- **GitHub:** [My GitHub Profile](ADD_GITHUB_LINK)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/sisanda-manqina-874715242/)
 
 ---
