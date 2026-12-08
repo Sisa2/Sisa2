@@ -22,7 +22,7 @@ I'm working towards becoming an **AI Engineer**, building AI-powered application
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
+
 
 **Data Analysis & Libraries**
 
