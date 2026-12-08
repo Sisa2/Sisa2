@@ -78,21 +78,12 @@ Helped build a responsive company website, working on the front end and parts of
 - Advanced SQL and data management
 - Microsoft Foundry and Azure AI services
 
-### 🎯 Areas of Interest
 
-- Generative AI and Large Language Models
-- AI agents and automation
-- Cloud-based AI solutions
-- AI for social impact
-- AI and cybersecurity
 
 ### 📫 Connect With Me
 
-I'm always keen to connect with developers, learn from other engineers and contribute to meaningful technology projects.
-
-- **Email:** ADD_PUBLIC_EMAIL
 - **GitHub:** [My GitHub Profile](ADD_GITHUB_LINK)
-- **LinkedIn:** [Connect with me](ADD_LINKEDIN_LINK)
+- **LinkedIn:** [Connect with me]([ADD_LINKEDIN_LINK](https://www.linkedin.com/in/sisanda-manqina-874715242/))
 
 ---
 
