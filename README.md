@@ -1,6 +1,6 @@
 # Hi, I'm Sisanda Manqina 👋
 
-### Aspiring AI Engineer | Python Developer | Computer Science Graduate | Cape Town, South Africa
+### Aspiring AI Engineer 
 
 I'm a Computer Science graduate focused on **artificial intelligence, software development and intelligent systems**. I like understanding how things work behind the scenes, and I learn best by building: I turn what I study into small, practical projects that use real APIs, real data and real cloud services.
 
